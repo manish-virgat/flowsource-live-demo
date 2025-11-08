@@ -58,6 +58,8 @@ import {
   isKubernetesAvailable,
 } from '@backstage/plugin-kubernetes';
 
+import {FlowsourceDemoPluginPage} from '@internal/plugin-flowsource-demo-plugin';
+
 const techdocsContent = (
   <EntityTechdocsContent>
     <TechDocsAddons>
@@ -221,6 +223,11 @@ const websiteEntityPage = (
     <EntityLayout.Route path="/docs" title="Docs">
       {techdocsContent}
     </EntityLayout.Route>
+
+    <EntityLayout.Route path="/flowsource-demo-plugin" title="My Plugin Space">
+    <FlowsourceDemoPluginPage/>
+    </EntityLayout.Route>
+    
   </EntityLayout>
 );
 
